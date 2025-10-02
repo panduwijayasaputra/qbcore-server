@@ -1,0 +1,23 @@
+# Cache and temporary files
+cache/
+logs/
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.log
+
+# Server configuration backups
+server.cfg.bkp
+
+# Node.js related files (if using any resources with npm dependencies)
+node_modules/
+
+# Database files (if you have local database files you don't want to commit)
+*.sqlite
+*.db
+
+# Specific resource cache/data folders you might want to ignore
+# (adjust based on your specific resources)
+resources/[qb]/qb-core/data/
+resources/[qb]/qb-inventory/images/
